@@ -76,9 +76,10 @@ Below are representative predictions illustrating the model's ability to localiz
 1.  **Download the Data:** Obtain the [Input Dataset here](https://drive.google.com/file/d/19inwa0n1W4DZamjCOm5XAlztvqG_xkjP/view?usp=sharing).
 2.  **Clone the Repository:**
     ```bash
-    git clone https://github.com/your-username/cnn-cat-dog-classifier.git
+    git clone https://github.com/samnaqvi3737/Dog-and-Cat-classification.git
     cd cnn-cat-dog-classifier
     ```
+
 3.  **Install Dependencies:**
     ```bash
     pip install -r requirements.txt
